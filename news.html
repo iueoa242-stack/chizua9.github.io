@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEWS - ペットならできる!!</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #171c28;
+    color: #eeeeee;
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+.news-container {
+    max-width: 720px;
+    margin: 30px auto;
+    background: #242c3d;
+    border: 1px solid #46536b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.news-header {
+    padding: 18px 24px;
+    background: #35445e;
+    border-bottom: 3px solid #65b9ff;
+}
+
+.news-label {
+    color: #78c5ff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.news-header h1 {
+    margin: 5px 0 0;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.news-content {
+    padding: 28px;
+}
+
+.category {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #356b9d;
+    color: white;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.headline {
+    margin: 20px 0;
+    font-size: 27px;
+    line-height: 1.5;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.headline span {
+    color: #75c6ff;
+}
+
+.news-divider {
+    height: 1px;
+    background: #46536b;
+    margin: 22px 0;
+}
+
+.article {
+    font-size: 15px;
+    line-height: 2.1;
+    color: #d2d9e5;
+}
+
+.article strong {
+    color: #ffffff;
+}
+
+.highlight {
+    margin-top: 24px;
+    padding: 18px;
+    background: #303d53;
+    border-left: 4px solid #65b9ff;
+    border-radius: 4px;
+}
+
+.highlight-title {
+    color: #79c8ff;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.highlight p {
+    margin: 0;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.news-footer {
+    padding: 14px 24px;
+    background: #1d2534;
+    color: #8794a9;
+    font-size: 11px;
+    text-align: right;
+}
+
+@media (max-width: 500px) {
+    .headline {
+        font-size: 22px;
+    }
+
+    .news-content {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="news-container">
+
+    <header class="news-header">
+        <div class="news-label">GAME INFORMATION</div>
+        <h1>NEWS / お知らせ</h1>
+    </header>
+
+    <main class="news-content">
+
+        <span class="category">最新情報</span>
+
+        <h2 class="headline">
+            ペットならできる!!<br>
+            <span>ついに公開間近！</span>
+        </h2>
+
+        <div class="news-divider"></div>
+
+        <div class="article">
+            企画担当 <strong>ぽてうさ邸</strong> によりますと、<br>
+            年内に『<strong>プロローグストーリー</strong>』が
+            公開される予定です！
+            <br><br>
+            ついに明らかになる物語の始まり。
+            今後の続報にもぜひご期待ください！
+        </div>
+
+        <div class="highlight">
+            <div class="highlight-title">COMING SOON</div>
+            <p>『プロローグストーリー』</p>
+            <p>公開予定：年内</p>
+        </div>
+
+    </main>
+
+    <footer class="news-footer">
+        PETTO NARA DEKIRU!! NEWS
+    </footer>
+
+</div>
+
+</body>
+</html>
